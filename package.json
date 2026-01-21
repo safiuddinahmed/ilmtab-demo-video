@@ -1,0 +1,28 @@
+{
+  "name": "ilmtab-demo-video",
+  "version": "1.0.0",
+  "description": "ProductHunt demo video for IlmTab",
+  "scripts": {
+    "start": "remotion preview",
+    "build": "remotion render Video IlmTabDemo out/video.mp4",
+    "render:landscape": "remotion render src/index.ts IlmTab-Landscape-Enhanced out/ilmtab-landscape-enhanced.mp4",
+    "render:portrait": "remotion render src/index.ts IlmTab-Portrait-Enhanced out/ilmtab-portrait-enhanced.mp4",
+    "render:all": "npm run render:landscape && npm run render:portrait",
+    "upgrade": "remotion upgrade"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.234",
+    "@remotion/eslint-config": "4.0.234",
+    "@remotion/eslint-plugin": "4.0.234",
+    "remotion": "4.0.234",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.45",
+    "@types/web": "^0.0.125",
+    "eslint": "^8.56.0",
+    "prettier": "^3.1.1",
+    "typescript": "^5.3.3"
+  }
+}
